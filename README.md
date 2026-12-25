@@ -25,16 +25,16 @@ npm run build
 
 The built files will go into the `dist/` folder.
 
-## Adding real screenshots
+## Screenshots
 
-Right now, the site shows simple placeholder boxes where the app screenshots go. When you take real screenshots of ClipStack, save them into `public/screenshots/` with these names:
+The site includes clean app screenshots in `public/screenshots/`:
 
 - `main-history.png` (1320 x 820)
 - `detail-panel.png` (1320 x 820)
 - `settings-backup.png` (1320 x 820)
 - `quick-panel.png` (420 x 620)
 
-The site will pick them up on its own.
+You can replace any of those files with newer captures whenever you update the app.
 
 ## Updating the download link
 
