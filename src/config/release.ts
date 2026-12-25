@@ -1,4 +1,4 @@
-export interface ReleaseConfig {
+﻿export interface ReleaseConfig {
   appName: string;
   appVersion: string;
   releaseStatus: string;
@@ -15,9 +15,10 @@ export interface ReleaseConfig {
 export const RELEASE_CONFIG: ReleaseConfig = {
   appName: 'ClipStack',
   appVersion: '1.0.0',
-  releaseStatus: 'Release Candidate',
+  releaseStatus: 'Latest Release',
   platform: 'Windows 10 / 11 (64-bit)',
-  downloadUrl: null,
-  releaseNotesUrl: 'https://github.com/smarthsharma07/ClipStack/releases',
+  downloadUrl:
+    'https://github.com/smarthsharma07/ClipStack/releases/download/v1.0.0/ClipStack-1.0.0.Setup.exe',
+  releaseNotesUrl: 'https://github.com/smarthsharma07/ClipStack/releases/tag/v1.0.0',
   repositoryUrl: 'https://github.com/smarthsharma07/ClipStack',
 };
