@@ -1,4 +1,4 @@
-import { RELEASE_CONFIG } from '../config/release';
+﻿import { RELEASE_CONFIG } from '../config/release';
 
 export function Footer() {
   return (
@@ -30,7 +30,7 @@ export function Footer() {
         </nav>
 
         <p className="footer-copy">
-          © {new Date().getFullYear()} ClipStack · MIT License
+          Â© {new Date().getFullYear()} ClipStack Â· MIT License
         </p>
       </div>
     </footer>
